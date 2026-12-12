@@ -1,0 +1,5 @@
+-- ======================================================================
+-- Script de povoamento com dados de exemplo
+-- Cole aqui, na ordem, os blocos 2.1 a 2.8 enviados no chat.
+-- Rode no Workbench depois do 01_criar_banco.sql.
+-- ======================================================================

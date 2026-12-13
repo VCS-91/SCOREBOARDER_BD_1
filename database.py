@@ -7,6 +7,7 @@ ErroIntegridade = mysql.connector.IntegrityError
 ErroConexao = conexao.ErroConexao
 
 SCRIPT_CRIACAO = "01_criar_banco.sql"
+SCRIPT_POVOAMENTO = "02_povoar_banco.sql"
 
 
 def _verificar(codigo: str, sql: str) -> str:
@@ -51,6 +52,7 @@ def _consultar_um(codigo: str, sql: str, params: tuple = ()):
 def iniciar_banco() -> None:
     if not conexao.banco_existe():
         conexao.executar_script(SCRIPT_CRIACAO)
+        conexao.executar_script(SCRIPT_POVOAMENTO)
     conexao.conectar().close()
 
 
